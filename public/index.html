@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asisten Administrasi Guru</title>
+    <!-- Library untuk merender Markdown menjadi HTML bersih -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Asisten Administrasi Guru</h1>
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <div id="chat-box"></div>
+
+    <form id="chat-form">
+        <input type="text" id="user-input" placeholder="Tanyakan administrasi guru..." autocomplete="off">
+        <button type="submit" title="Kirim Pesan">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path></svg>
+        </button>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
